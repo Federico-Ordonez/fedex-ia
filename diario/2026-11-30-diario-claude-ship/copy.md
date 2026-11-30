@@ -1,4 +1,4 @@
-Estado: programado en Buffer para el lunes 30 de noviembre 20:43 (Buenos Aires)
+Estado: programado en Buffer para el martes 1 de diciembre 19:27 (Buenos Aires)
 
 # Claude Ship, de Anthropic, revisa, corrige y aprueba código — 23 de noviembre de 2026
 
