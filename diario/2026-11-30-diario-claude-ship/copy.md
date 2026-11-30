@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Claude Ship, de Anthropic, revisa, corrige y aprueba código — 23 de noviembre de 2026
 
