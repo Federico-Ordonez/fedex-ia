@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Cloudflare lanza Search for Agents: tu web, con buscador para agentes de IA — 25 de noviembre de 2026
 
