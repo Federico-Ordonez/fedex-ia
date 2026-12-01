@@ -1,0 +1,58 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "fondo": "blanco",
+   "eyebrow": "Google · 30 de noviembre",
+   "titular": "Historial activo, sin entrenar a la IA.",
+   "bajada": "Google separa las dos cosas en Búsqueda, Maps y Shopping.",
+   "pastillas": [
+    "Historial de Google",
+    "Desliza →"
+   ],
+   "objeto": "portada",
+   "alt": "Ilustración 3D de un candado perla junto a un cubo azul sobre una base. Texto: Historial activo, sin entrenar a la IA."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "Google · 30 de noviembre",
+   "titular": "Un ajuste nuevo separa historial y entrenamiento.",
+   "cuerpo": "Según Google, podrás dejar activado el historial de servicios de Búsqueda y excluir tu actividad futura del entrenamiento de IA generativa. Antes, la única forma era apagar el historial.",
+   "objeto": "ajuste",
+   "alt": "Ilustración 3D de dos interruptores, uno blanco encendido y otro gris apagado, con una pieza azul. Texto: Un ajuste nuevo separa historial y entrenamiento.",
+   "zoom": 0.9
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "gris",
+   "eyebrow": "Google · 30 de noviembre",
+   "titular": "Llegará al mundo en los próximos meses.",
+   "cuerpo": "Google dice que se despliega globalmente en los próximos meses. No da fecha de inicio, ni lista de países, ni dice qué planes o plataformas incluye.",
+   "objeto": "mundo",
+   "alt": "Ilustración 3D de una esfera perla con un anillo azul inclinado. Texto: Llegará al mundo en los próximos meses."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "Google · 30 de noviembre",
+   "titular": "Solo vale tu actividad futura.",
+   "cuerpo": "El ajuste aplica a tu actividad futura en Búsqueda, Maps y Shopping, y Google no dice qué pasa con la anterior. Lo cambias en myactivity.google.com.",
+   "objeto": "futuro",
+   "alt": "Ilustración 3D de una escalera de bloques perla que sube hacia un bloque azul. Texto: Solo vale tu actividad futura."
+  },
+  {
+   "tipo": "cierre",
+   "fondo": "blanco",
+   "titular": "¿Dejarías tu historial activado?",
+   "cuerpo": "Guarda el post para revisar tu ajuste cuando llegue.",
+   "pastillas": [
+    "Seguí a @fedex.ia",
+    "Guardar"
+   ],
+   "fuente": "blog.google",
+   "objeto": "cierre",
+   "alt": "Ilustración 3D de un marcador azul junto a una tarjeta perla. Texto: ¿Dejarías tu historial activado?"
+  }
+ ]
+}
