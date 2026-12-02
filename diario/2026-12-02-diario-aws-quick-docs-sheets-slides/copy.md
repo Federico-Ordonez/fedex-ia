@@ -16,8 +16,8 @@ Estado: pendiente de aprobación
 1. Portada (blanco). Eyebrow «AWS · 30 de noviembre». «Los agentes de Amazon editan tus documentos.» Bajada: «AWS presentó Quick Docs, Sheets y Slides. Qué hacen y cuándo llegan.» Pastillas «Amazon Quick» y «Desliza →». Objeto 3D: dos hojas apiladas, esfera azul y cubo plateado. Alt: Ilustración 3D de dos hojas perla apiladas con un marcador azul encima, junto a un cubo plateado. Texto: Los agentes de Amazon editan tus documentos.
 2. (oscuro) «Quick suma tres apps de oficina.» Según AWS, los agentes de IA pueden comentar, actualizar datos y editar con control de cambios dentro de los archivos. Quick Sheets admite más de 500 funciones y tablas dinámicas. Objeto 3D: tres placas, una azul. Alt: Ilustración 3D de tres placas perla de distinta altura, una de ellas azul, sobre un piso claro.
 3. (gris) «Quick Docs llega en vista previa en diciembre.» Según AWS, Quick Sheets y Quick Slides llegan en vista previa en enero de 2027. AWS no especifica planes, precios ni en qué países está disponible. Objeto 3D: pilas de discos, una con tapa azul. Alt: Ilustración 3D de dos cilindros plateados y uno azul alineados como un calendario simple.
-4. (oscuro) «Qué cambia si trabajas con documentos.» Según AWS, un agente puede editar un archivo con control de cambios, así que ves qué tocó. Todavía no hay planes ni precios publicados: espera a verlos antes de migrar tu trabajo. Objeto 3D: base con tarjeta y esfera azul. Alt: Ilustración 3D de una tarjeta perla con una esfera azul que la recorre, sobre una base blanca.
-5. Cierre (blanco). «¿Dejarías que un agente edite tus documentos?» Guarda el post para revisar Quick cuando salga la vista previa. Pastillas «Seguí a @fedex.ia» y «Guardar». Fuente: aboutamazon.com ›. Objeto: cierre del kit. Alt: Ilustración 3D de un marcador azul sobre una tarjeta perla.
+4. (oscuro) «Qué cambia si trabajás con documentos.» Según AWS, un agente puede editar un archivo con control de cambios, así que ves qué tocó. Todavía no hay planes ni precios publicados: esperá a verlos antes de migrar tu trabajo. Objeto 3D: base con tarjeta y esfera azul. Alt: Ilustración 3D de una tarjeta perla con una esfera azul que la recorre, sobre una base blanca.
+5. Cierre (blanco). «¿Dejarías que un agente edite tus documentos?» Guardá el post para revisar Quick cuando salga la vista previa. Pastillas «Seguí a @fedex.ia» y «Guardar». Fuente: aboutamazon.com ›. Objeto: cierre del kit. Alt: Ilustración 3D de un marcador azul sobre una tarjeta perla.
 
 ## Caption para copiar (131 palabras + 5 hashtags)
 ```text
@@ -25,9 +25,9 @@ AWS anunció el 30 de noviembre Quick Docs, Quick Sheets y Quick Slides, tres ap
 
 Quick Docs llega en vista previa en diciembre. Quick Sheets y Quick Slides, en enero de 2027, también en vista previa. AWS no especifica planes, precios ni en qué países está disponible.
 
-Para ti, por ahora es una novedad para seguir de cerca: todavía no se puede usar de forma general. Si trabajas con informes, tablas o presentaciones, mira cómo se maneja el control de cambios cuando abran la vista previa.
+Para vos, por ahora es una novedad para seguir de cerca: todavía no se puede usar de forma general. Si trabajás con informes, tablas o presentaciones, mirá cómo se maneja el control de cambios cuando abran la vista previa.
 
-Guarda este post y sigue a @fedex.ia para ver cada novedad de IA en español.
+Guarda este post y seguí a @fedex.ia para ver cada novedad de IA en español.
 
 #InteligenciaArtificial #NoticiasIA #IAenEspañol #AWS #Agentes
 ```
