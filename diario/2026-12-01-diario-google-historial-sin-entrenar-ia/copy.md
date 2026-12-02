@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Google separa el historial de Búsqueda del entrenamiento de IA
 
