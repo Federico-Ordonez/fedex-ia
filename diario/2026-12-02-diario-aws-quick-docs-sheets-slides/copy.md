@@ -27,7 +27,7 @@ Quick Docs llega en vista previa en diciembre. Quick Sheets y Quick Slides, en e
 
 Para vos, por ahora es una novedad para seguir de cerca: todavía no se puede usar de forma general. Si trabajás con informes, tablas o presentaciones, mirá cómo se maneja el control de cambios cuando abran la vista previa.
 
-Guarda este post y seguí a @fedex.ia para ver cada novedad de IA en español.
+Guardá este post y seguí a @fedex.ia para ver cada novedad de IA en español.
 
 #InteligenciaArtificial #NoticiasIA #IAenEspañol #AWS #Agentes
 ```
