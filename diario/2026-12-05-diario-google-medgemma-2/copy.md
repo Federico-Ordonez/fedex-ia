@@ -30,6 +30,7 @@ Se descarga en Hugging Face y Ollama, y también está en Google Cloud. Google n
 Ojo: Google aclara que no está pensado para diagnosticar ni decidir tratamientos, y que sus respuestas necesitan verificación. Si una app de salud lo usa, no reemplaza a tu médico.
 
 Guarda este post y sigue a @fedex.ia para más novedades de IA.
+
 #InteligenciaArtificial #NoticiasIA #IAenEspañol #MedGemma #Google
 ```
 
