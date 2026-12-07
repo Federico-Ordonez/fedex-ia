@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # ChatGPT Dots llega a Plus (OpenAI) — 2 de diciembre de 2026
 

@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Meta lanza Muse Charm, un aparato de bolsillo para su agente de IA — 3 de diciembre de 2026
 
