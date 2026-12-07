@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "fondo": "blanco",
+   "eyebrow": "Google · 2 de diciembre",
+   "titular": "Traducción de voz en 70 idiomas.",
+   "bajada": "Google lanzó Gemini 4 Live Translate.",
+   "pastillas": [
+    "Live Translate",
+    "Desliza →"
+   ],
+   "objeto": "portada",
+   "alt": "Ilustración 3D de dos bloques perla enfrentados con una esfera azul entre ellos. Texto: Traducción de voz en 70 idiomas."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "Google · 2 de diciembre",
+   "titular": "Gemini 4 Live Translate traduce voz en vivo.",
+   "cuerpo": "Según Google, traduce más de 70 idiomas y empieza en menos de dos segundos, frente a más de tres antes. Funciona con cualquier auricular.",
+   "objeto": "voz",
+   "alt": "Ilustración 3D de un disco de plata junto a un cilindro azul, que representan el sonido y la traducción."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "gris",
+   "eyebrow": "Google · 2 de diciembre",
+   "titular": "Llega a Translate, Meet y desarrolladores.",
+   "cuerpo": "Según Google, está en Google Translate para Android e iOS a nivel global y en Meet para suscriptores elegibles de Google AI. En gafas inteligentes parte en EE. UU. y Corea.",
+   "objeto": "mapa",
+   "alt": "Ilustración 3D de tres cubos grafito de distinto tamaño con uno azul."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "Google · 2 de diciembre",
+   "titular": "Atiende a clientes en otro idioma.",
+   "cuerpo": "Puedes probarlo en la app Google Translate con tus auriculares. Según Google, todo el audio generado lleva una marca de agua SynthID.",
+   "objeto": "cliente",
+   "alt": "Ilustración 3D de una esfera blanca y un cubo perla unidos por una barra azul."
+  },
+  {
+   "tipo": "cierre",
+   "fondo": "blanco",
+   "titular": "¿Con quién lo probarías primero?",
+   "cuerpo": "Guarda el post para tenerlo a mano cuando lo necesites.",
+   "pastillas": [
+    "Seguí a @fedex.ia",
+    "Guardar"
+   ],
+   "fuente": "blog.google",
+   "objeto": "cierre",
+   "alt": "Ilustración 3D de un marcador azul junto a una tarjeta perla. Texto: ¿Con quién lo probarías primero?"
+  }
+ ]
+}
