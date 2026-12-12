@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Claude Duet sale de la vista previa (Anthropic, 10 de diciembre de 2026)
 
