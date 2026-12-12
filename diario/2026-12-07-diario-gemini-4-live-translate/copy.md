@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Gemini 4 Live Translate (Google, 2 de diciembre)
 
