@@ -1,4 +1,4 @@
-Estado: pendiente de programar en Buffer (aprobado por Fede)
+Estado: programado en Buffer para el sábado 12 de diciembre 14:00 (Buenos Aires)
 
 # Claude Duet sale de la vista previa (Anthropic, 10 de diciembre de 2026)
 
