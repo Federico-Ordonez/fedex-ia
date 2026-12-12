@@ -1,0 +1,7 @@
+{"slides":[
+{"tipo":"portada","fondo":"blanco","eyebrow":"Anthropic · 10 de diciembre","titular":"Claude Duet ya no tiene lista de espera.","bajada":"Anthropic sacó su agente de la vista previa. Quién puede usarlo y quién no.","pastillas":["Claude Duet","Desliza →"],"objeto":"portada"},
+{"tipo":"noticia","fondo":"oscuro","eyebrow":"Anthropic · 10 de diciembre","titular":"Duet avanza tareas sin que se las pidas.","cuerpo":"Según Anthropic, revisa tus herramientas conectadas, como el correo y el calendario. La nueva versión termina más trabajo y interrumpe menos.","objeto":"avanza"},
+{"tipo":"noticia","fondo":"gris","eyebrow":"Anthropic · 10 de diciembre","titular":"Está en más de 150 países.","cuerpo":"Es para planes Pro, Max, Ultra y Team (en Team, desde el 17 de diciembre). Quedan fuera el EEE, el Reino Unido y Suiza.","objeto":"paises"},
+{"tipo":"noticia","fondo":"oscuro","eyebrow":"Anthropic · 10 de diciembre","titular":"Te consulta antes de lo importante.","cuerpo":"Según Anthropic, pide tu aprobación antes de enviar un correo o comprar, pero no siempre pregunta antes, por ejemplo en tareas programadas.","objeto":"permiso"},
+{"tipo":"cierre","fondo":"blanco","titular":"¿Qué tarea le dejarías a Duet?","cuerpo":"Guarda el post para revisarlo cuando llegue a tu país.","pastillas":["Seguí a @fedex.ia","Guardar"],"fuente":"claude.com","objeto":"cierre"}
+]}

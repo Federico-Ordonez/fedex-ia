@@ -1,0 +1,59 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "fondo": "blanco",
+   "eyebrow": "Intuit y Anthropic · 8 de diciembre",
+   "titular": "Tu contabilidad, ahora dentro de Claude.",
+   "bajada": "Intuit y Anthropic lanzaron QuickBooks en Claude. Qué hace y dónde está disponible.",
+   "pastillas": [
+    "QuickBooks",
+    "Desliza →"
+   ],
+   "objeto": "portada",
+   "alt": "Ilustración 3D de una pila de tarjetas perla junto a una esfera azul. Texto: Tu contabilidad, ahora dentro de Claude."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "Intuit y Anthropic · 8 de diciembre",
+   "titular": "Claude ordena tus cuentas en QuickBooks.",
+   "cuerpo": "Según Intuit, Claude puede categorizar transacciones, conciliar cuentas y gestionar facturas. Cada cambio se muestra antes y se guarda solo si lo apruebas.",
+   "objeto": "ordena",
+   "alt": "Ilustración 3D de una fila de cubos claros con uno azul que se destaca. Texto: Claude ordena tus cuentas en QuickBooks.",
+   "zoom": 1.0
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "gris",
+   "eyebrow": "Intuit y Anthropic · 8 de diciembre",
+   "titular": "Solo en Estados Unidos, por ahora.",
+   "cuerpo": "Según Intuit, el plugin está disponible solo en EE. UU. y sus funciones dependen de tu plan de QuickBooks. La versión para contadores está en beta.",
+   "objeto": "pais",
+   "alt": "Ilustración 3D de una esfera perla con un marcador azul encima. Texto: Solo en Estados Unidos, por ahora.",
+   "zoom": 0.95
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "Intuit y Anthropic · 8 de diciembre",
+   "titular": "Puedes preguntarle cómo va tu caja.",
+   "cuerpo": "Si tu negocio está en EE. UU., puedes preguntar qué te deben y si alcanza para la nómina. Anthropic dice que no usa esos datos para entrenar sus modelos.",
+   "objeto": "barras",
+   "alt": "Ilustración 3D de cuatro barras que suben, la última en azul. Texto: Puedes preguntarle cómo va tu caja."
+  },
+  {
+   "tipo": "cierre",
+   "fondo": "blanco",
+   "titular": "¿Le darías tus cuentas a Claude?",
+   "cuerpo": "Guarda el post para tenerlo a mano.",
+   "pastillas": [
+    "Seguí a @fedex.ia",
+    "Guardar"
+   ],
+   "fuente": "investors.intuit.com",
+   "objeto": "cierre",
+   "alt": "Ilustración 3D de un marcador azul y una tarjeta perla. Texto: ¿Le darías tus cuentas a Claude?"
+  }
+ ]
+}
