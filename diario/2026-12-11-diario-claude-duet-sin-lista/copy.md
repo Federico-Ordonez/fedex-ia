@@ -1,4 +1,4 @@
-Estado: programado en Buffer para el sábado 12 de diciembre 12:00 (Buenos Aires)
+Estado: pendiente de programar en Buffer (aprobado por Fede)
 
 # Claude Duet sale de la vista previa (Anthropic, 10 de diciembre de 2026)
 
@@ -20,11 +20,11 @@ Estado: programado en Buffer para el sábado 12 de diciembre 12:00 (Buenos Aires
 4. Qué significa (oscuro). «Te consulta antes de lo importante.» «Según Anthropic, pide tu aprobación antes de enviar un correo o comprar, pero no siempre pregunta antes, por ejemplo en tareas programadas.» Objeto: portal de dos pilares grafito con barra azul y una esfera blanca. Alt: Ilustración 3D de dos pilares negros unidos por una barra azul y una esfera blanca delante. Texto: Te consulta antes de lo importante.
 5. Cierre (blanco). «¿Qué tarea le dejarías a Duet?» «Guarda el post para revisarlo cuando llegue a tu país.» Pastillas: «Seguí a @fedex.ia», «Guardar». Fuente: claude.com. Objeto: cierre del kit. Alt: Ilustración 3D de un marcador azul junto a una tarjeta perla. Texto: ¿Qué tarea le dejarías a Duet?
 
-## Caption para copiar (126 palabras + 5 hashtags)
+## Caption para copiar (133 palabras + 5 hashtags)
 ```text
-Anthropic sacó el 10 de diciembre a Claude Duet de la vista previa y quitó la lista de espera. Duet es un agente que revisa tus herramientas conectadas, como el correo y el calendario, y avanza tareas sin que se las pidas. Según Anthropic, esta versión termina más trabajo, interrumpe menos y muestra más de lo que hace.
+Anthropic sacó el 10 de diciembre a Claude Duet de la vista previa y quitó la lista de espera. Duet es un agente que revisa tus herramientas conectadas, como el correo y el calendario, y avanza tareas sin que se las pidas. Según Anthropic, esta versión termina más trabajo e interrumpe menos.
 
-Está en más de 150 países para planes Pro, Max, Ultra y Team, en iOS, Android, Mac y web. En Team se activa el 17 de diciembre. Quedan fuera el EEE, el Reino Unido y Suiza por ahora. Usa los mismos límites de tu plan. Antes de acciones importantes te consulta, pero no siempre pregunta antes. Guarda este post y sigue a @fedex.ia para más novedades de IA.
+Está en más de 150 países para planes Pro, Max, Ultra y Team, en iOS, Android, Mac y web. En Team se activa el 17 de diciembre. Quedan fuera el EEE, el Reino Unido y Suiza por ahora. Algunas cuentas ven una oferta de 500 USD para probarlo. El anuncio no la detalla, así que revisa la tuya. Antes de acciones importantes te consulta, pero no siempre pregunta antes. Guarda este post y sigue a @fedex.ia para más novedades de IA.
 
 #InteligenciaArtificial #NoticiasIA #IAenEspañol #Claude #Anthropic
 ```
@@ -38,6 +38,9 @@ Fuentes: claude.com/resources/articles/claude-duet-waitlist-lifted (anuncio ofic
 ```text
 Si Duet te ayudara con una tarea de tu semana, ¿cuál le darías primero?
 ```
+
+## Dato agregado a pedido de Fede
+- «Algunas cuentas ven una oferta de 500 USD para probarlo»: lo verificó Fede en su propia cuenta. No figura en el anuncio, el changelog ni el artículo de ayuda de Anthropic; por eso el caption aclara que el anuncio no la detalla. Condiciones, plan y vencimiento: sin verificar.
 
 ## Fuentes por slide
 Todas las slides usan la misma fuente (claude.com); la línea va solo en el cierre.
