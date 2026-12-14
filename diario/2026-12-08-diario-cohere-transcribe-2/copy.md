@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Cohere Transcribe 2 · 8 dic 2026
 
