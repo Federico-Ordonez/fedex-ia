@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Nano Banana 3 separa las imágenes en capas (Google, 8 de diciembre de 2026)
 
