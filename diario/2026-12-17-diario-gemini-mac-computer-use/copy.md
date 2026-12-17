@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Gemini: uso de computadora gratis en Mac (Google, 15 de diciembre de 2026)
 
