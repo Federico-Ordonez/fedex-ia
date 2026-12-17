@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "fondo": "blanco",
+   "eyebrow": "Google · 15 de diciembre",
+   "titular": "Tararea y Google arma la canción.",
+   "bajada": "Google lanzó Lyria 4, su modelo de música. Qué hace y quién puede usarlo.",
+   "pastillas": [
+    "Lyria 4",
+    "Desliza →"
+   ],
+   "objeto": "portada",
+   "alt": "Ilustración 3D de cinco columnas de distinta altura, la del centro azul, como un ecualizador. Texto: Tararea y Google arma la canción."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "Google · 15 de diciembre",
+   "titular": "Lyria 4 planea la canción antes de crearla.",
+   "cuerpo": "Según Google, arma un plan con ritmo, instrumentos y letra antes de crear temas de hasta cinco minutos. Puedes partir de un tarareo y cambiar una parte sin rehacer el resto.",
+   "objeto": "plan",
+   "alt": "Ilustración 3D de una base perla con tres bloques, uno azul. Texto: Lyria 4 planea la canción antes de crearla."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "gris",
+   "eyebrow": "Google · 15 de diciembre",
+   "titular": "Está en Flow Music; en Gemini, solo Ultra.",
+   "cuerpo": "En la app de Gemini es una vista previa para suscriptores de Google AI Ultra. Google no especifica en qué países está disponible y las subidas de voz varían por región.",
+   "objeto": "disco",
+   "alt": "Ilustración 3D de un disco plateado con un disco azul encima y un cubo blanco al lado. Texto: Está en Flow Music; en Gemini, solo Ultra."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "Google · 15 de diciembre",
+   "titular": "Una pista a tu medida para tus videos.",
+   "cuerpo": "Si haces videos, puedes crear una pista propia y cambiar solo la parte que no te sirve. Según Google, cada tema lleva una marca de agua SynthID.",
+   "objeto": "pista",
+   "alt": "Ilustración 3D de una barra larga blanca con un tramo azul en el medio. Texto: Una pista a tu medida para tus videos."
+  },
+  {
+   "tipo": "cierre",
+   "fondo": "blanco",
+   "titular": "¿Qué canción crearías primero?",
+   "cuerpo": "Guarda el post para probarlo cuando puedas.",
+   "pastillas": [
+    "Seguí a @fedex.ia",
+    "Guardar"
+   ],
+   "fuente": "blog.google",
+   "objeto": "cierre",
+   "alt": "Ilustración 3D de un marcador azul junto a una tarjeta perla. Texto: ¿Qué canción crearías primero?"
+  }
+ ]
+}
