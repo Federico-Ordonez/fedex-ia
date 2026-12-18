@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Claude quick write dicta en otras apps (Anthropic, 17 de diciembre de 2026)
 
