@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # ChatGPT Voice con video y pantalla compartida (OpenAI, 18 de diciembre de 2026)
 
