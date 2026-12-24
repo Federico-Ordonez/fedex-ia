@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "fondo": "blanco",
+   "eyebrow": "OpenAI · 23 de diciembre",
+   "titular": "ChatGPT ahora crea sonido.",
+   "bajada": "Efectos, ambiente y música desde texto.",
+   "pastillas": [
+    "Sonido en ChatGPT",
+    "Desliza →"
+   ],
+   "objeto": "portada",
+   "alt": "Ilustración 3D de cinco barras verticales de distinta altura, como un ecualizador, grises y plateadas con una barra azul al centro. Texto: ChatGPT ahora pone sonido a tus proyectos."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "OpenAI · 23 de diciembre",
+   "titular": "Describes un sonido y ChatGPT lo crea.",
+   "cuerpo": "Según OpenAI, con texto puedes generar y superponer efectos de sonido, ambiente, música instrumental y voz. Sirve para un proyecto nuevo o uno que ya tienes.",
+   "objeto": "ondas",
+   "alt": "Ilustración 3D de una esfera perla rodeada por dos anillos planos concéntricos y una pequeña esfera azul. Texto: Describes un sonido y ChatGPT lo crea."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "gris",
+   "eyebrow": "OpenAI · 23 de diciembre",
+   "titular": "Llega a planes pagos, en web y escritorio.",
+   "cuerpo": "OpenAI dice que el despliegue es global y no nombra países. En ChatGPT hace falta razonamiento alto, no está en Instant y no llega a la API.",
+   "objeto": "planes",
+   "alt": "Ilustración 3D de una fila de cuatro cubos, tres grafito y uno azul. Texto: Llega a planes pagos, en web y escritorio."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "OpenAI · 23 de diciembre",
+   "titular": "Sirve para ambientar tus videos y juegos.",
+   "cuerpo": "Puedes pedir lluvia de fondo o un crujido de puerta, como el ejemplo de OpenAI. No admite canciones con letra, cantar, clonar voces ni imitar a un artista.",
+   "objeto": "ambiente",
+   "alt": "Ilustración 3D de un cilindro perla con un anillo azul flotando encima. Texto: Sirve para ambientar tus videos y juegos."
+  },
+  {
+   "tipo": "cierre",
+   "fondo": "blanco",
+   "titular": "¿Qué sonido le pondrías a tu próximo video?",
+   "cuerpo": "Guarda el post para probarlo en tu próximo proyecto.",
+   "pastillas": [
+    "Seguí a @fedex.ia",
+    "Guardar"
+   ],
+   "fuente": "help.openai.com",
+   "objeto": "cierre",
+   "alt": "Ilustración 3D de un marcador azul y una tarjeta perla. Texto: ¿Qué sonido le pondrías a tu próximo video?"
+  }
+ ]
+}
