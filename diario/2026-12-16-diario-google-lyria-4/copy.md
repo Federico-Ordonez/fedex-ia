@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Lyria 4 de Google edita canciones por partes (Google, 15 de diciembre de 2026)
 
