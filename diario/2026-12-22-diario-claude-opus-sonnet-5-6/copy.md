@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Claude Opus 5.6 y Sonnet 5.6 · 21 de diciembre de 2026
 
