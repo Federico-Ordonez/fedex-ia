@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Meta Muse Network · 21 de diciembre de 2026
 
