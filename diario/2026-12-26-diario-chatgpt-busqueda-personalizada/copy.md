@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # OpenAI · Búsqueda de ChatGPT y personalización · 25 de diciembre de 2026
 
