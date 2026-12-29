@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # OpenAI · Sonido en ChatGPT y Codex · 23 de diciembre de 2026
 
