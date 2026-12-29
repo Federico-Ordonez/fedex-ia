@@ -1,4 +1,4 @@
-Estado: programado en Buffer para el martes 29 de diciembre 19:27 (Buenos Aires)
+Estado: programado en Buffer para el miércoles 30 de diciembre 18:47 (Buenos Aires)
 
 # Anthropic · Claude Desktop quita una prueba antifraude · 28 de diciembre de 2026
 
