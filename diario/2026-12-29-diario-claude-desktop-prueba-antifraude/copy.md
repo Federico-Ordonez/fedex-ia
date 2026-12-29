@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Anthropic · Claude Desktop quita una prueba antifraude · 28 de diciembre de 2026
 
