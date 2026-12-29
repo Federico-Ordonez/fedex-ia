@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Mistral · Voxtral 3.1 · 21 de diciembre de 2026
 
