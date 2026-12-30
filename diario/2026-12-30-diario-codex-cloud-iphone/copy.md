@@ -20,7 +20,7 @@ Estado: pendiente de aprobación
 4. (oscuro) «Para instalarla todavía necesitas una Mac.» Cuerpo: Abrir el enlace no instala la app. Compilarla, firmarla e instalarla requiere una Mac con Xcode. Android y Apple Watch no tienen vista previa. Objeto: base plana con tapa y cubo azul. Alt: Ilustración 3D de un bloque plano perla con una pieza azul al lado. Texto: Para instalarla todavía necesitas una Mac.
 5. Cierre (blanco) «¿Qué app probarías primero?» Cuerpo: Guarda el post para probar tu idea. Pastillas: Seguí a @fedex.ia / Guardar. Fuente: help.openai.com. Objeto: cierre. Alt: Ilustración 3D de un marcador azul sobre una tarjeta perla. Texto: ¿Qué app probarías primero?
 
-## Caption para copiar (126 palabras + 5 hashtags)
+## Caption para copiar (133 palabras + 5 hashtags)
 ```text
 OpenAI sumó a Codex Cloud la vista previa de apps de iPhone y iPad en el navegador. Según la empresa, describes la app en una tarea en la nube y Codex muestra una versión interactiva junto al chat, donde pruebas los controles y pides cambios.
 
