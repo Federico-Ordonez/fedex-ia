@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # OpenAI · Vista previa de apps de iPhone y iPad en Codex Cloud · 28 de diciembre de 2026
 
