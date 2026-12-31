@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "fondo": "blanco",
+   "eyebrow": "Meta · 29 de diciembre",
+   "titular": "Separa la voz de cualquier canción.",
+   "bajada": "Meta publicó Stem Fission. Qué hace y qué necesitas.",
+   "pastillas": [
+    "Stem Fission",
+    "Desliza →"
+   ],
+   "objeto": "portada",
+   "alt": "Ilustración 3D de cuatro bloques de distinta altura, uno azul, sobre una base. Texto: Separa voz, batería y bajo de cualquier canción."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "Meta · 29 de diciembre",
+   "titular": "Stem Fission divide una canción en cuatro pistas.",
+   "cuerpo": "Según Meta, separa voz, batería, bajo y el resto de los instrumentos. Otro modelo quita la reverb de una voz aislada.",
+   "objeto": "pistas",
+   "alt": "Ilustración 3D de un disco grande a la izquierda y cuatro discos finos apilados a la derecha, uno azul. Texto: Stem Fission divide una canción en cuatro pistas."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "gris",
+   "eyebrow": "Meta · 29 de diciembre",
+   "titular": "Es gratis, pero hay que instalarlo.",
+   "cuerpo": "El código y los modelos están en GitHub y Hugging Face con licencia MIT, y Meta recomienda usar una GPU. No especifica en qué países está disponible.",
+   "objeto": "instala",
+   "alt": "Ilustración 3D de una caja abierta de color perla con una esfera azul encima. Texto: Es gratis, pero hay que instalarlo."
+  },
+  {
+   "tipo": "noticia",
+   "fondo": "oscuro",
+   "eyebrow": "Meta · 29 de diciembre",
+   "titular": "Sirve para sacar la voz de una canción.",
+   "cuerpo": "Si editas videos o haces remixes, puedes aislar la voz o el ritmo de un tema. Revisa que tengas los derechos de la canción antes de usarla.",
+   "objeto": "onda",
+   "alt": "Ilustración 3D de una fila de barras de distinta altura, como una onda de sonido, con una barra azul. Texto: Sirve para sacar la voz de una canción."
+  },
+  {
+   "tipo": "cierre",
+   "fondo": "blanco",
+   "titular": "¿A qué canción le sacarías la voz?",
+   "cuerpo": "Guarda el post por si lo necesitas en tu próximo video.",
+   "pastillas": [
+    "Seguí a @fedex.ia",
+    "Guardar"
+   ],
+   "fuente": "github.com",
+   "objeto": "cierre",
+   "alt": "Ilustración 3D de un marcador azul sobre una tarjeta perla. Texto: ¿A qué canción le sacarías la voz?"
+  }
+ ]
+}
