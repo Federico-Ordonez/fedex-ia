@@ -1,4 +1,4 @@
-Estado: pendiente de aprobación
+Estado: aprobado, pasado a main
 
 # Google: Gemini 3.8 y 3.6 Flash duplican su precio en la API — 2027-01-01
 
